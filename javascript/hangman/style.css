@@ -1,0 +1,41 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  background-color: lightblue;
+}
+.grayedOut {
+
+    opacity: 0.5;
+    pointer-events: none;
+    color: blueviolet;
+    
+    
+}
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: red;
+}
+
+
+.key {
+    color: brown;
+}
+h2 {
+    color: lightseagreen;
+}
+
+p {
+    color: brown;
+}
+
+#tries {
+    color: brown;
+
+}
+#word {
+  
+  white-space: pre-wrap; 
+  
+}
+
